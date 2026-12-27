@@ -124,15 +124,3 @@ For every request above:
    - Go to the **Body** tab → select **raw** → choose **JSON**.
    - Paste the JSON body shown in the `curl` examples above.
 4. Click **Send** and inspect the JSON response and HTTP status code.
-
-| Thymeleaf Feature | REST API Equivalent |
-|---|---|
-| `GET /categories` | `GET /api/categories` |
-| `GET /categories/new` + `POST /categories` | `POST /api/categories` (JSON body) |
-| `GET /categories/edit/{id}` + `POST /categories` | `GET /api/categories/{id}` & `PUT /api/categories/{id}` |
-| `GET /categories/delete/{id}` | `DELETE /api/categories/{id}` |
-| `GET /products` | `GET /api/products` |
-| `GET /products?keyword=&categoryId=` | `GET /api/products?keyword=&categoryId=` |
-| `GET /products/new` + `POST /products` | `POST /api/products` (JSON body) |
-| `GET /products/edit/{id}` + `POST /products` | `GET /api/products/{id}` & `PUT /api/products/{id}` |
-| `GET /products/delete/{id}` | `DELETE /api/products/{id}` |
