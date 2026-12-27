@@ -14,13 +14,3 @@ Make sure `.env` is configured (`DB_URL`, `DB_USERNAME`, `DB_PASSWORD`), then ru
 cd /mnt/Disk2/Projects/Learning/Java/mvc_main_rest
 set -a && source .env && set +a && ./mvnw spring-boot:run
 ```
-
-## Testing with Postman
-
-For every request above:
-1. Choose the HTTP method (`GET`, `POST`, `PUT`, or `DELETE`).
-2. Enter the URL (e.g. `http://localhost:8080/api/products`).
-3. For **`POST`** and **`PUT`**:
-   - Go to the **Body** tab → select **raw** → choose **JSON**.
-   - Paste the JSON body shown in the `curl` examples above.
-4. Click **Send** and inspect the JSON response and HTTP status code.
