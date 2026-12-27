@@ -1,7 +1,6 @@
 # mvc_main_rest — Spring Boot REST API
 
-A pure JSON REST API converted from the Thymeleaf/MVC project (`MVC-main-project`).  
-Supports full CRUD for **Categories** and **Products** (with `@ManyToOne` relationship, search by name, and filter by category).
+A simple Spring Boot JSON REST API supporting full CRUD for **Categories** and **Products** (with `@ManyToOne` relationship, search by name, and filter by category).
 
 ## Tech Stack
 - Java 21
